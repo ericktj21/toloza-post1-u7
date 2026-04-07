@@ -29,24 +29,24 @@ A continuación, se presentan las capturas de pantalla que demuestran el cumplim
 
 ### 1. Lista Inicial Vacía
 Verificación de que el sistema inicia correctamente con una base de datos limpia (Estado 200 OK).
-![GET Vacio](img/1_GET_VACIO.png)
+![GET Vacio](img/get_200.png)
 
 ### 2. Creación de Tarea (Válido)
 Registro exitoso de una nueva tarea enviando un JSON correcto (Estado 201 Created).
-![POST Valido](img/2_POST_VALIDO.png)
+![POST Valido](img/post_201.png)
 
 ### 3. Validación de Datos (Sin Título)
 Prueba de que el sistema rechaza peticiones incompletas gracias a `@Valid` (Estado 400 Bad Request).
-![POST Invalido](img/3_POST_INVALIDO.png)
+![POST Invalido](img/post_400.png)
 
 ### 4. Búsqueda de ID Inexistente
 Manejo de excepciones cuando se solicita un recurso que no existe (Estado 404 Not Found).
-![GET 404](img/4_GET_404.png)
+![GET 404](img/get_404.png)
 
 ### 5. Eliminación de Tarea
 Verificación de borrado físico en la base de datos (Estado 204 No Content).
-![DELETE](img/6_DELETE.png)
+![DELETE](img/delete_204.png)
 
 ### 6. Logs de Consola (Arquitectura Limpia)
 Evidencia de que los logs de Spring Boot y Hibernate reflejan una ejecución organizada sin mezcla de responsabilidades entre capas.
-![Logs](img/7_LOGS.png)
+![Logs](img/logs_ejecucion.png)
